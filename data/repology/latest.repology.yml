@@ -1,3 +1,38 @@
+- repo: termux
+  srcname: ffsend
+  binname: ffsend
+  visiblename: ffsend
+  version: 0.2.77
+  origversion: null
+  status: newest
+  summary: A fully featured Firefox Send client
+  maintainers:
+    - termux@github
+- repo: pacstall
+  srcname: ffsend-bin
+  binname: ffsend-bin
+  visiblename: ffsend-bin
+  version: 0.2.77
+  origversion: 0.2.77-1
+  status: newest
+  summary: Easily and securely share files from the command line
+- repo: scoop
+  subrepo: main
+  binname: ffsend
+  visiblename: ffsend
+  version: 0.2.76
+  origversion: null
+  status: outdated
+  licenses:
+    - GPL-3.0-only
+- repo: gnuguix
+  srcname: ffsend
+  binname: ffsend
+  visiblename: ffsend
+  version: 0.2.77
+  origversion: null
+  status: newest
+  summary: Easily and securely share files from the command line
 - repo: homebrew
   srcname: ffsend
   visiblename: ffsend
@@ -143,14 +178,6 @@
     - Unicode-DFS-2016
   categories:
     - net-misc
-- repo: gnuguix
-  srcname: ffsend
-  binname: ffsend
-  visiblename: ffsend
-  version: 0.2.77
-  origversion: null
-  status: newest
-  summary: Easily and securely share files from the command line
 - repo: liguros_stable
   srcname: net-misc/ffsend
   visiblename: net-misc/ffsend
@@ -301,6 +328,17 @@
     - eduardo@eduardoquiros.com
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: ffsend
+  visiblename: ffsend
+  version: 0.2.77
+  origversion: null
+  status: newest
+  summary: Easily and securely share files from the command line. A fully featured Firefox Send client
+  maintainers:
+    - eduardo@eduardoquiros.com
+  licenses:
+    - GPL-3.0-only
 - repo: nix_unstable
   srcname: ffsend
   visiblename: ffsend
@@ -354,33 +392,6 @@
     - GPLv3
   categories:
     - Unspecified
-- repo: pacstall
-  srcname: ffsend-bin
-  binname: ffsend-bin
-  visiblename: ffsend-bin
-  version: 0.2.77
-  origversion: 0.2.77-1
-  status: newest
-  summary: Easily and securely share files from the command line
-- repo: scoop
-  subrepo: main
-  binname: ffsend
-  visiblename: ffsend
-  version: 0.2.76
-  origversion: null
-  status: outdated
-  licenses:
-    - GPL-3.0-only
-- repo: termux
-  srcname: ffsend
-  binname: ffsend
-  visiblename: ffsend
-  version: 0.2.77
-  origversion: null
-  status: newest
-  summary: A fully featured Firefox Send client
-  maintainers:
-    - termux@github
 - repo: void_x86_64
   subrepo: x86_64
   srcname: ffsend
