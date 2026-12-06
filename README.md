@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,430 · **Forks**: 207 · **Open issues**: 95 · **Contributors**: 28
+- **Stars**: 7,431 · **Forks**: 206 · **Open issues**: 95 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-08 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-10 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last720d | 2024-12-15 | 1 | 2 | 1 | 3 | 2 | 16 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last720d | 2024-12-16 | 1 | 2 | 1 | 3 | 2 | 16 |
 
 ## Release assets
 
@@ -71,17 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [ffsend-v0.2.77-linux-x64](https://github.com/timvisee/ffsend/releases/download/v0.2.77/ffsend-v0.2.77-linux-x64) | 11.2 MiB | `other` |
 | [ffsend-v0.2.77-linux-x64-static](https://github.com/timvisee/ffsend/releases/download/v0.2.77/ffsend-v0.2.77-linux-x64-static) | 16.1 MiB | `other` |
-
-## Distribution status
-
-Reported by **32** distros on [repology.org](https://repology.org/project/ffsend). **17** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.2.77` | ✅ latest |
-| Nix unstable | `0.2.77` | ✅ latest |
-| Void | `0.2.77` | ✅ latest |
-| Alpine edge | `0.2.76` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -92,4 +81,4 @@ Install metadata for ffsend lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:58:11Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:08:13Z._
