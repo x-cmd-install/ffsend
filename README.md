@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.2.77` (2025-02-04)
-- **Last commit**: 2025-11-20
+- **Last commit**: 2026-12-09
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 7,432 · **Forks**: 206 · **Open issues**: 95 · **Contributors**: 28
+- **Stars**: 7,431 · **Forks**: 207 · **Open issues**: 95 · **Contributors**: 30
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 27 · **Open PRs**: 4 · **Closed issues**: 66 · **Open issues**: 29 · **Commits**: 923
+- **Releases**: 79 · **Merged PRs**: 28 · **Open PRs**: 4 · **Closed issues**: 66 · **Open issues**: 29 · **Commits**: 925
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-13 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last720d | 2024-12-18 | 1 | 2 | 1 | 3 | 2 | 16 |
+| 30d | 2026-11-09 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-10 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-10 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last180d | 2026-06-12 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 360d | 2025-12-14 | 0 | 1 | 1 | 0 | 1 | 1 |
+| last720d | 2024-12-19 | 1 | 3 | 1 | 3 | 2 | 18 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for ffsend lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:25:27Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:01:29Z._
