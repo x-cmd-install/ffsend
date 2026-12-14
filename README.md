@@ -14,11 +14,11 @@ x install ffsend
 
 ## Code insight
 
-Total: **9,773** lines of code across **77** files in the top 5 languages.
+Total: **10,067** lines of code across **82** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 4,606 | 477 | 886 | 66 |
+| Rust | 4,897 | 481 | 937 | 71 |
 | Bash | 2,536 | 45 | 73 | 7 |
 | Json | 1,211 | 0 | 0 | 2 |
 | PowerShell | 510 | 0 | 5 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.2.77` (2025-02-04)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-13
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 7,435 · **Forks**: 207 · **Open issues**: 95 · **Contributors**: 30
+- **Stars**: 7,437 · **Forks**: 207 · **Open issues**: 95 · **Contributors**: 32
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 28 · **Open PRs**: 3 · **Closed issues**: 66 · **Open issues**: 29 · **Commits**: 927
+- **Releases**: 79 · **Merged PRs**: 28 · **Open PRs**: 3 · **Closed issues**: 66 · **Open issues**: 29 · **Commits**: 935
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 1 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-14 | 0 | 1 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-14 | 0 | 1 | 0 | 0 | 0 | 2 |
-| last180d | 2026-06-16 | 0 | 1 | 0 | 0 | 0 | 2 |
-| 360d | 2025-12-18 | 0 | 1 | 0 | 0 | 1 | 2 |
-| last720d | 2024-12-23 | 1 | 3 | 0 | 3 | 2 | 20 |
+| 30d | 2026-11-14 | 0 | 1 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-15 | 0 | 1 | 0 | 0 | 0 | 5 |
+| 90d | 2026-09-15 | 0 | 1 | 0 | 0 | 0 | 5 |
+| last180d | 2026-06-17 | 0 | 1 | 0 | 0 | 0 | 5 |
+| 360d | 2025-12-19 | 0 | 1 | 0 | 0 | 1 | 5 |
+| last720d | 2024-12-24 | 1 | 3 | 0 | 3 | 2 | 28 |
 
 ## Release assets
 
@@ -71,17 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [ffsend-v0.2.77-linux-x64](https://github.com/timvisee/ffsend/releases/download/v0.2.77/ffsend-v0.2.77-linux-x64) | 11.2 MiB | `other` |
 | [ffsend-v0.2.77-linux-x64-static](https://github.com/timvisee/ffsend/releases/download/v0.2.77/ffsend-v0.2.77-linux-x64-static) | 16.1 MiB | `other` |
-
-## Distribution status
-
-Reported by **32** distros on [repology.org](https://repology.org/project/ffsend). **17** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.2.77` | ✅ latest |
-| Nix unstable | `0.2.77` | ✅ latest |
-| Void | `0.2.77` | ✅ latest |
-| Alpine edge | `0.2.76` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -92,4 +81,4 @@ Install metadata for ffsend lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:45:19Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:09:18Z._
