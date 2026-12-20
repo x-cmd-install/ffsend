@@ -1,3 +1,23 @@
+- repo: crates_io
+  srcname: ffsend
+  visiblename: ffsend
+  version: 0.2.77
+  origversion: null
+  status: newest
+  summary: |-
+    Easily and securely share files from the command line.
+    A fully featured Send client.
+- repo: nix_stable_25_11
+  srcname: ffsend
+  visiblename: ffsend
+  version: 0.2.77
+  origversion: null
+  status: newest
+  summary: Easily and securely share files from the command line. A fully featured Firefox Send client
+  maintainers:
+    - eduardo@eduardoquiros.com
+  licenses:
+    - GPL-3.0-only
 - repo: alpine_edge
   subrepo: testing
   srcname: ffsend
@@ -87,15 +107,6 @@
     - timvisee@aur
   licenses:
     - GPL3
-- repo: crates_io
-  srcname: ffsend
-  visiblename: ffsend
-  version: 0.2.77
-  origversion: null
-  status: newest
-  summary: |-
-    Easily and securely share files from the command line.
-    A fully featured Send client.
 - repo: gentoo_ovl_guru
   srcname: net-misc/ffsend
   visiblename: net-misc/ffsend
@@ -274,17 +285,6 @@
   version: 0.2.76
   origversion: null
   status: outdated
-  summary: Easily and securely share files from the command line. A fully featured Firefox Send client
-  maintainers:
-    - eduardo@eduardoquiros.com
-  licenses:
-    - GPL-3.0-only
-- repo: nix_stable_25_11
-  srcname: ffsend
-  visiblename: ffsend
-  version: 0.2.77
-  origversion: null
-  status: newest
   summary: Easily and securely share files from the command line. A fully featured Firefox Send client
   maintainers:
     - eduardo@eduardoquiros.com
