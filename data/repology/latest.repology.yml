@@ -55,7 +55,7 @@
   binname: ffsend
   visiblename: ffsend
   version: 0.2.77
-  origversion: 0.2.77-1
+  origversion: 0.2.77-2
   status: newest
   summary: Easily and securely share files from the command line. A Send client.
   maintainers:
@@ -96,6 +96,17 @@
   summary: |-
     Easily and securely share files from the command line.
     A fully featured Send client.
+- repo: nix_stable_25_11
+  srcname: ffsend
+  visiblename: ffsend
+  version: 0.2.77
+  origversion: null
+  status: newest
+  summary: Easily and securely share files from the command line. A fully featured Firefox Send client
+  maintainers:
+    - eduardo@eduardoquiros.com
+  licenses:
+    - GPL-3.0-only
 - repo: gentoo_ovl_guru
   srcname: net-misc/ffsend
   visiblename: net-misc/ffsend
@@ -279,17 +290,6 @@
     - eduardo@eduardoquiros.com
   licenses:
     - GPL-3.0-only
-- repo: nix_stable_25_11
-  srcname: ffsend
-  visiblename: ffsend
-  version: 0.2.77
-  origversion: null
-  status: newest
-  summary: Easily and securely share files from the command line. A fully featured Firefox Send client
-  maintainers:
-    - eduardo@eduardoquiros.com
-  licenses:
-    - GPL-3.0-only
 - repo: nix_stable_26_05
   srcname: ffsend
   visiblename: ffsend
@@ -392,6 +392,43 @@
   summary: A fully featured Firefox Send client
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: ffsend
+  binname: ffsend
+  visiblename: ffsend
+  version: 0.2.77
+  origversion: 0.2.77-1
+  status: newest
+  summary: Easily and securely share files from the command line. A Send client.
+  maintainers:
+    - bbj@aur
+  licenses:
+    - GPL-3.0-or-later
+- repo: vaur
+  srcname: ffsend-bin
+  binname: ffsend-bin
+  visiblename: ffsend-bin
+  version: 0.2.77
+  origversion: 0.2.77-2
+  status: newest
+  summary: Easily and securely share files from the command line. A Send client.
+  maintainers:
+    - bbj@aur
+    - axionl@aur
+  licenses:
+    - GPL-3.0-or-later
+- repo: vaur
+  srcname: ffsend-git
+  binname: ffsend-git
+  visiblename: ffsend-git
+  version: 0.2.74.ccd489ce
+  origversion: 0.2.74.ccd489ce-1
+  status: rolling
+  summary: Easily and securely share files from the command line. A Send client.
+  maintainers:
+    - timvisee@aur
+  licenses:
+    - GPL3
 - repo: void_x86_64
   subrepo: x86_64
   srcname: ffsend
